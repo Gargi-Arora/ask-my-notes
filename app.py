@@ -22,6 +22,7 @@ def index_pdf(data):
     return chunks, vectors
 
 st.title("Ask My Notes")
+st.caption("Don't upload personal documents. Text is sent to Google's Gemini API.")
 file = st.file_uploader("Upload a PDF", type="pdf")
 
 if file:
