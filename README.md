@@ -2,6 +2,8 @@
 
 Upload a PDF, ask a question and get an answer with page citations. If the retrieved notes don't contain the answer, the app is instructed to say so.
 
+**Live demo:**  https://ask-my-notes-uc6caxehnugbtgzuhinjhi.streamlit.app/
+
 ## How it works
 
 1. PyMuPDF extracts text page by page, which is split into overlapping chunks.
