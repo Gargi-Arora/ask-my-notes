@@ -1,0 +1,21 @@
+question,page
+What is virtualization?,1
+"If one virtual machine crashes, are the others affected?",2
+At which implementation level do Docker containers work?,2
+Which tool lets programs built for one processor run on another?,2
+The Java Virtual Machine is an example of which level?,3
+Which technique runs a guest operating system without any modification?,4
+Which kind of hypervisor works without a host operating system?,5
+Which hypervisor type has comparatively more overhead?,6
+How does Linux get turned into a hypervisor?,7
+Which open-source hypervisor supports both full and para-virtualization?,7
+How do several VMs share one processor?,8
+Who translates a VM's memory into actual RAM?,9
+Can a physical device be given straight to one virtual machine?,10
+What do we call a group of connected VMs working as one system?,11
+How is a single physical server split into many servers?,13
+How are VMs moved from one physical machine to another?,12
+How can resource management lower energy consumption?,12
+What is VDI?,14
+What controls network behaviour through software?,16
+How are separate storage resources combined into one pool?,17
